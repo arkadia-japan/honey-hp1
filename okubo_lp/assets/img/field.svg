@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320">
+  <defs>
+    <linearGradient id="g" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#a6cdb8"/>
+      <stop offset="1" stop-color="#6aa08a"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="320" rx="24" fill="#f4f6f5"/>
+  <rect x="40" y="120" width="480" height="140" rx="18" fill="url(#g)"/>
+  <circle cx="460" cy="90" r="26" fill="#e3f3ee"/>
+  <text x="280" y="260" text-anchor="middle" font-family="'Noto Sans JP'" font-size="20" fill="#6f7a73">環境配慮の飼育地</text>
+</svg>
+

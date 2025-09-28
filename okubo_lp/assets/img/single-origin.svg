@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320">
+  <rect width="560" height="320" rx="24" fill="#f4f6f5"/>
+  <g transform="translate(80,40)">
+    <circle cx="80" cy="120" r="60" fill="#d9c89e"/>
+    <circle cx="220" cy="120" r="60" fill="#c9b27d"/>
+    <circle cx="360" cy="120" r="60" fill="#b69d62"/>
+    <text x="200" y="240" text-anchor="middle" font-family="'Noto Sans JP'" font-size="20" fill="#6f7a73">シングルオリジン</text>
+  </g>
+</svg>
+
